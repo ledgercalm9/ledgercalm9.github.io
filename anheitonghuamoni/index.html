@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑童话模拟恐怖三只熊_暗黑童话三只熊解析_模拟恐怖三只熊故事</title>
+<meta name="description" content="暗黑童话模拟恐怖三只熊官方网站，深度解析模拟恐怖三只熊的叙事结构、角色设定与视听手法，提供三只熊故事设定集、创作档案与体验入口。">
+<meta name="keywords" content="暗黑童话,模拟恐怖,三只熊,模拟恐怖三只熊,暗黑童话解析">
+<link rel="canonical" href="https://sanxiong.example.com/">
+<meta property="og:title" content="暗黑童话模拟恐怖三只熊｜故事设定与创作档案">
+<meta property="og:description" content="模拟恐怖三只熊：把经典三只熊童话改写为模拟恐怖现场，记录森林木屋、三份粥与一次不被允许的闯入。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#151a1f;
+  --ink-2:#1e262e;
+  --ink-3:#2a343d;
+  --paper:#f2efe7;
+  --paper-2:#e6e1d5;
+  --main:#7a1f2b;
+  --main-2:#a8323f;
+  --accent:#c9a227;
+  --accent-2:#e0c25a;
+  --muted:#8e97a1;
+  --line:rgba(122,31,43,.16);
+  --shadow:0 18px 40px -20px rgba(15,20,25,.55);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1.05em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.7rem 1.1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(21,26,31,.94);
+  backdrop-filter:blur(8px);
+  color:#e9e4d8;
+  border-bottom:1px solid rgba(201,162,39,.28);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.16rem;font-weight:700;letter-spacing:.06em;color:#f4efe2;
+}
+.logo .mark{
+  width:32px;height:32px;flex:0 0 32px;border-radius:8px;
+  background:linear-gradient(140deg,var(--main-2),var(--main) 60%,#3b0f16);
+  display:grid;place-items:center;font-size:.86rem;color:var(--accent-2);
+  border:1px solid rgba(201,162,39,.5);
+}
+.nav-toggle{
+  background:transparent;border:1px solid rgba(233,228,216,.35);color:#e9e4d8;
+  border-radius:10px;padding:.42rem .7rem;font-size:.9rem;display:none;
+}
+.site-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.94rem;}
+.site-nav a{position:relative;padding:.32rem 0;color:#d9d3c6;transition:color .25s;}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--accent-2);transition:width .28s ease;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:#fff;}
+.site-nav a:hover::after,.site-nav a:active::after{width:100%;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#f3eee2;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 78% 12%, rgba(168,50,63,.42), transparent 62%),
+    radial-gradient(700px 400px at 8% 88%, rgba(201,162,39,.20), transparent 60%),
+    linear-gradient(160deg,#151a1f 0%,#1e262e 48%,#14181c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);
+  opacity:.7;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4.4rem 0 4.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(201,162,39,.42);
+  border-radius:999px;padding:.32rem .9rem;margin-bottom:1.2rem;
+  font-family:system-ui,sans-serif;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.3rem);color:#fff;margin-bottom:.5em;
+  text-shadow:0 6px 26px rgba(0,0,0,.45);
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero-lead{font-size:clamp(1rem,1.35vw,1.12rem);color:#cfc8ba;max-width:34em;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;}
+.chip{
+  font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.06em;
+  border:1px solid rgba(233,228,216,.28);border-radius:999px;padding:.3rem .8rem;color:#ddd6c7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.78rem 1.6rem;font-size:.95rem;border:1px solid transparent;
+  transition:transform .22s ease,background .25s,box-shadow .25s,color .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--main-2),var(--main));color:#fff;box-shadow:0 12px 26px -14px rgba(168,50,63,.9);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 30px -14px rgba(168,50,63,1);}
+.btn-ghost{border-color:rgba(233,228,216,.45);color:#f0ebdf;}
+.btn-ghost:hover{background:rgba(233,228,216,.12);transform:translateY(-2px);}
+.hero-art{
+  position:relative;border-radius:18px;overflow:hidden;
+  border:1px solid rgba(201,162,39,.35);box-shadow:var(--shadow);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.72) contrast(1.08);}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(transparent,rgba(13,17,20,.9));
+  font-size:.82rem;color:#e6e0d2;font-family:system-ui,sans-serif;
+}
+
+/* ---------- section base ---------- */
+section{padding:4rem 0;}
+.section-head{margin-bottom:2.2rem;max-width:52em;}
+.section-head h2{font-size:clamp(1.5rem,2.7vw,2.1rem);color:var(--ink);}
+.section-head h2 span{color:var(--main-2);}
+.section-head p{color:#3c464f;margin-bottom:0;}
+.kicker{
+  font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--main-2);margin-bottom:.55rem;display:block;
+}
+.alt{background:var(--paper-2);}
+.dark{background:linear-gradient(165deg,#161c22,#222b34);color:#e6e0d3;}
+.dark .section-head h2{color:#fff;}
+.dark .section-head p{color:#b6bec7;}
+.dark .kicker{color:var(--accent-2);}
+
+/* ---------- intro grid ---------- */
+.intro-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:2.2rem;align-items:start;}
+.intro-text p:last-child{margin-bottom:0;}
+.fact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:0 12px 30px -24px rgba(21,26,31,.8);
+}
+.fact-card h3{font-size:1.06rem;color:var(--main);margin-bottom:.9rem;}
+.fact-list{list-style:none;margin:0;padding:0;font-family:system-ui,sans-serif;font-size:.92rem;}
+.fact-list li{display:flex;justify-content:space-between;gap:1rem;padding:.52rem 0;border-bottom:1px dashed rgba(122,31,43,.2);}
+.fact-list li:last-child{border-bottom:none;}
+.fact-list span{color:#55606b;}
+.fact-list strong{color:var(--ink);text-align:right;}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  font-family:system-ui,sans-serif;
+}
+.filter-bar label{font-size:.86rem;color:var(--main);margin-right:.2rem;}
+.filter-btn{
+  background:#fff;border:1px solid rgba(122,31,43,.28);color:#4b3136;
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.filter-btn:hover{border-color:var(--main-2);transform:translateY(-1px);}
+.filter-btn[aria-pressed="true"],.filter-btn.is-active{background:var(--main);color:#fff;border-color:var(--main);}
+.search-input{
+  flex:1 1 200px;min-width:180px;max-width:320px;
+  border:1px solid rgba(122,31,43,.3);border-radius:999px;
+  padding:.46rem 1rem;font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-input::placeholder{color:#9a8f8c;}
+.filter-empty{
+  font-family:system-ui,sans-serif;font-size:.9rem;color:var(--main);
+  background:#fff;border:1px dashed rgba(122,31,43,.35);border-radius:12px;
+  padding:1rem 1.2rem;display:none;
+}
+.filter-empty.show{display:block;}
+
+/* ---------- chapter cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;}
+.story-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.story-card:hover,.story-card:focus-within{
+  transform:translateY(-6px);box-shadow:0 22px 44px -26px rgba(21,26,31,.85);border-color:rgba(168,50,63,.5);
+}
+.story-card figure{margin:0;position:relative;overflow:hidden;}
+.story-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;filter:saturate(.8);}
+.story-card:hover img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;z-index:2;
+  font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.08em;
+  background:rgba(122,31,43,.92);color:#fff;border-radius:6px;padding:.22rem .6rem;
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;color:var(--ink);margin-bottom:.45rem;}
+.card-body p{font-size:.93rem;color:#4a545e;margin-bottom:1rem;}
+.card-actions{margin-top:auto;display:flex;gap:.6rem;align-items:center;font-family:system-ui,sans-serif;}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;
+  border:1px solid rgba(122,31,43,.28);background:#faf8f3;color:#5b4348;
+  border-radius:999px;padding:.32rem .78rem;transition:all .22s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--main-2);color:var(--main);}
+.like-btn.is-liked{background:rgba(168,50,63,.12);border-color:var(--main-2);color:var(--main);}
+.fav-btn.is-fav{background:rgba(201,162,39,.18);border-color:var(--accent);color:#7a5f10;}
+.like-btn:active,.fav-btn:active{transform:scale(.95);}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin-top:1rem;padding-left:1.9rem;}
+.timeline::before{
+  content:"";position:absolute;left:.5rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(rgba(201,162,39,.7),rgba(168,50,63,.45));
+}
+.tl-item{position:relative;padding:0 0 1.9rem 0;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.9rem;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);border:2px solid #202a33;box-shadow:0 0 0 4px rgba(201,162,39,.16);
+}
+.tl-item h3{font-size:1.04rem;color:#fff;margin-bottom:.3rem;}
+.tl-item .tl-date{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--accent-2);letter-spacing:.1em;display:block;margin-bottom:.25rem;}
+.tl-item p{color:#b9c1c9;font-size:.94rem;margin-bottom:0;}
+
+/* ---------- craft columns ---------- */
+.craft-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.craft-item{
+  background:#fff;border-radius:var(--radius);padding:1.35rem 1.4rem;
+  border:1px solid var(--line);border-left:4px solid var(--main-2);
+  transition:transform .26s ease,border-left-color .26s;
+}
+.craft-item:hover{transform:translateY(-5px);border-left-color:var(--accent);}
+.craft-item h3{font-size:1.02rem;color:var(--main);}
+.craft-item p{font-size:.93rem;color:#4a545e;margin-bottom:0;}
+
+/* ---------- quote / feature ---------- */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.feature-art{border-radius:16px;overflow:hidden;border:1px solid rgba(201,162,39,.32);box-shadow:var(--shadow);}
+.feature-art img{width:100%;aspect-ratio:5/4;object-fit:cover;filter:saturate(.7);}
+blockquote{
+  margin:0 0 1.2rem;padding:0 0 0 1.1rem;border-left:3px solid var(--accent);
+  font-size:1.06rem;color:#fff;font-style:italic;
+}
+.feature p{color:#b9c1c9;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:62em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1.02rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .22s;
+}
+.faq-q:hover{background:#f7f4ed;}
+.faq-q .arrow{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  border:1px solid rgba(122,31,43,.35);display:grid;place-items:center;
+  font-size:.8rem;color:var(--main);transition:transform .28s ease,background .28s;
+}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);background:var(--main);color:#fff;border-color:var(--main);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;
+  padding:0 1.2rem;color:#4a545e;font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem;}
+
+/* ---------- CTA / subscribe ---------- */
+.cta{
+  background:linear-gradient(150deg,#1b232b,#2a1420 70%,#181d22);
+  color:#eee8dc;border-radius:18px;padding:2.6rem 2.2rem;text-align:center;
+  border:1px solid rgba(201,162,39,.3);
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,2.5vw,1.95rem);}
+.cta p{color:#c2c9d1;max-width:44em;margin-inline:auto;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.4rem;}
+.cta-form input{
+  flex:1 1 240px;max-width:340px;border-radius:999px;border:1px solid rgba(233,228,216,.35);
+  background:rgba(255,255,255,.06);color:#f0ebdf;padding:.75rem 1.2rem;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#98a2ac;}
+.cta-msg{font-family:system-ui,sans-serif;font-size:.86rem;color:var(--accent-2);min-height:1.2em;margin-top:.6rem;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#12171c;color:#aeb6bf;padding:3rem 0 1.6rem;border-top:1px solid rgba(201,162,39,.22);}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(233,228,216,.1);}
+.footer-grid h3{font-size:1rem;color:#f0ebdf;margin-bottom:.8rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;font-family:system-ui,sans-serif;}
+.footer-grid li{margin-bottom:.5rem;}
+.footer-grid a:hover{color:var(--accent-2);}
+.footer-note{font-size:.85rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-family:system-ui,sans-serif;}
+
+/* ---------- toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1e262e;color:#f0ebdf;border:1px solid rgba(201,162,39,.45);
+  border-radius:999px;padding:.7rem 1.4rem;font-size:.88rem;font-family:system-ui,sans-serif;
+  box-shadow:var(--shadow);z-index:200;opacity:0;transition:transform .35s cubic-bezier(.2,.8,.3,1),opacity .35s;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,15,19,.72);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:300;
+  opacity:0;visibility:hidden;transition:opacity .28s,visibility .28s;
+}
+.modal-mask.show{opacity:1;visibility:visible;}
+.modal{
+  background:var(--paper);color:var(--ink);border-radius:16px;max-width:520px;width:100%;
+  padding:1.7rem 1.8rem 1.5rem;box-shadow:0 30px 60px -30px #000;
+  transform:translateY(14px) scale(.98);transition:transform .3s ease;
+  border-top:5px solid var(--main);
+}
+.modal-mask.show .modal{transform:none;}
+.modal h3{color:var(--main);font-size:1.14rem;margin-bottom:.7rem;}
+.modal p{font-size:.93rem;color:#414b55;}
+.modal-close{
+  margin-top:1rem;background:var(--main);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.5rem;font-size:.9rem;
+}
+.modal-close:hover{background:var(--main-2);}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:1px solid rgba(201,162,39,.5);
+  display:grid;place-items:center;font-size:1rem;opacity:0;visibility:hidden;
+  transition:opacity .3s,visibility .3s,transform .3s;z-index:150;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{transform:translateY(-3px);background:var(--main-2);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.4rem 0 3.6rem;}
+  .hero-art{order:-1;}
+  .intro-grid{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:1rem;}
+  .nav-toggle{display:block;}
+  .site-nav ul{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#171d23;border-top:1px solid rgba(201,162,39,.25);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .site-nav.open ul{max-height:420px;}
+  .site-nav a{display:block;padding:.85rem 1.2rem;border-bottom:1px solid rgba(233,228,216,.08);}
+  .site-nav a::after{display:none;}
+  section{padding:2.8rem 0;}
+  .hero h1{font-size:1.9rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:2rem 1.3rem;}
+  .timeline{padding-left:1.5rem;}
+  .tl-item::before{left:-1.5rem;}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.6rem,var(--maxw));}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+  .card-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">三</span>
+      <span>暗黑童话模拟恐怖三只熊</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#origin">项目缘起</a></li>
+        <li><a href="#chapters">三只熊档案</a></li>
+        <li><a href="#craft">恐怖技法</a></li>
+        <li><a href="#timeline">创作年表</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入现场</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">模拟恐怖 · 童话改写 · 森林档案</span>
+        <h1>暗黑童话模拟恐怖三只熊：<em>三份粥</em>、三把椅子与一次不被允许的闯入</h1>
+        <p class="hero-lead">我们把那则人人都听过的三只熊童话，还原成一份来自森林深处的模拟恐怖现场档案。木屋的门没有上锁，粥的温度记录还挂在墙上，三种不同尺寸的痕迹被逐一编号。你将以记录者的身份进入其中，理解暗黑童话模拟恐怖三只熊为何用克制取代惊吓。</p>
+        <div class="hero-meta">
+          <span class="chip">编号 SXB-03</span>
+          <span class="chip">体量 九章录音</span>
+          <span class="chip">档案更新 2026年12月</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看三只熊档案</a>
+          <a class="btn btn-ghost" href="#origin">了解模拟恐怖手法</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=1100&amp;q=70" alt="暗黑童话模拟恐怖三只熊故事中雾气弥漫的森林小径，通往前方的木屋">
+        <figcaption>模拟恐怖场景一：通往木屋的森林小径，雾线在第三棵松树处开始偏斜。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">项目缘起</span>
+        <h2>为什么把<em style="font-style:normal;color:var(--main-2)">三只熊</em>做成模拟恐怖</h2>
+        <p>三只熊的故事结构极其稳固，也因此在被反复讲述的过程中失去了重量。暗黑童话模拟恐怖三只熊要做的，是把那份重量重新放回原处——不是增加血腥，而是恢复现场的呼吸声。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p>在原初的三只熊叙事里，闯入者依次试过大碗、中碗和小碗，坐上过三把尺寸不同的椅子，最后在最小的那张床上睡着。这个过程原本就带着一种令人不安的精确：每一次选择都被环境记录下来，房屋本身比熊更像审判者。我们保留全部关键物证，把它们改成可被检视的记录。</p>
+          <p>所谓模拟恐怖，关键在于"像真的"。整个暗黑童话模拟恐怖三只熊项目拒绝旁白式的威慑，改用编号档案、手写批注、失败录制的音频与一份错漏百出的现场报告来推进。观众不是在听故事，而是在读一份不该被公开的卷宗。当读者发现记录者本人也可能进入了木屋，恐怖才真正成立。</p>
+          <p>三只熊在其中承担不同的功能：大熊是规则的来源，中熊是规则的执行者，小熊则是规则本身被破坏时留下的那一处空缺。我们刻意让三者的发声方式、行走节奏、留下的痕迹全部不一致，使空间始终处于被三种尺度同时测量的状态。</p>
+          <p>这套设定让暗黑童话模拟恐怖三只熊既不依赖突然的音效，也不依赖视觉上的血腥。它依赖的是读者的整理冲动——你会忍不住把档案排序、对照时间戳、计算粥的温度差。而每一次整理，都会把你更深地卷进这间木屋的记录里。</p>
+        </div>
+        <aside class="fact-card">
+          <h3>档案基础信息</h3>
+          <ul class="fact-list">
+            <li><span>项目编号</span><strong>SXB-03</strong></li>
+            <li><span>叙事体量</span><strong>九章录音</strong></li>
+            <li><span>核心物证</span><strong>三份粥、三椅、三床</strong></li>
+            <li><span>恐怖类型</span><strong>模拟恐怖 / 童话改写</strong></li>
+            <li><span>建议阅读方式</span><strong>按编号顺序</strong></li>
+            <li><span>最近修订</span><strong>2026年12月3日</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">档案目录</span>
+        <h2>三只熊的<em style="font-style:normal;color:var(--main-2)">关键章节</em>与物证记录</h2>
+        <p>以下章节按暗黑童话模拟恐怖三只熊的现场顺序排列，可按标签筛选或直接搜索关键词，查看对应的物证描述与记录摘要。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节筛选">
+        <label for="chapterSearch">筛选：</label>
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="room" aria-pressed="false">木屋空间</button>
+        <button class="filter-btn" data-filter="evidence" aria-pressed="false">物证</button>
+        <button class="filter-btn" data-filter="audio" aria-pressed="false">录音</button>
+        <input class="search-input" id="chapterSearch" type="search" placeholder="搜索章节关键词，如 粥 / 椅子" aria-label="搜索章节关键词">
+      </div>
+      <div class="filter-empty" id="filterEmpty" role="status">没有匹配的章节，请更换关键词试试。</div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="story-card" data-cat="room" data-key="木屋 门锁 雾线 小径 森林">
+          <figure>
+            <span class="card-tag">木屋空间</span>
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="暗黑童话模拟恐怖三只熊档案中的森林木屋外景，屋顶覆着薄雾">
+          </figure>
+          <div class="card-body">
+            <h3>第一章 · 木屋的门从不上锁</h3>
+            <p>记录显示木屋没有门锁，门轴却出现了被反复推动的磨损。三只熊的作息时间被贴在门内侧，最后一行的字迹明显属于第三种尺度。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="86">♡ <span>86</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="evidence" data-key="粥 温度 三份 大碗 中碗 小碗">
+          <figure>
+            <span class="card-tag">物证</span>
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="模拟恐怖三只熊物证记录中的三只大小不同的碗，对应三份粥的温度差异">
+          </figure>
+          <div class="card-body">
+            <h3>第二章 · 三份粥的温度差</h3>
+            <p>大碗已凉，中碗微温，小碗仍然烫口。温度曲线在同一时刻出现三次折点，记录者认为这是闯入者停留时间的直接证据。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="132">♡ <span>132</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="evidence" data-key="椅子 塌陷 尺寸 木质 痕迹">
+          <figure>
+            <span class="card-tag">物证</span>
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="三只熊故事中的木质椅子上留下的塌陷与磨损痕迹">
+          </figure>
+          <div class="card-body">
+            <h3>第三章 · 最小的那把椅子塌了</h3>
+            <p>三把椅子并排摆放，只有最小的一把出现断裂。断裂方向指向屋内，说明受力来自坐下的动作，而不是被推倒。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="74">♡ <span>74</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="audio" data-key="录音 呼吸 磁带 底噪 三声道">
+          <figure>
+            <span class="card-tag">录音</span>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="模拟恐怖三只熊录音档案中的旧式磁带与录音设备">
+          </figure>
+          <div class="card-body">
+            <h3>第四章 · 三声道的呼吸底噪</h3>
+            <p>录音里同时存在三个呼吸节奏，却没有任何一段可以确认来自屋内。我们把底噪单独抽出，得到一段近乎规律的敲门声。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="205">♡ <span>205</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="room" data-key="床 床单 凹陷 睡眠 三张床">
+          <figure>
+            <span class="card-tag">木屋空间</span>
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="暗黑童话模拟恐怖三只熊场景中三张尺寸不同的床，最小一张床单有凹陷">
+          </figure>
+          <div class="card-body">
+            <h3>第五章 · 最小那张床的凹陷</h3>
+            <p>前三张床的凹陷都按尺寸递增，只有最小的一张完全填满了一个人的轮廓。记录者在此处停止录音，只留下一行批注：她睡着了。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="158">♡ <span>158</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story-card" data-cat="audio" data-key="熊 脚步 台阶 重量 尺度">
+          <figure>
+            <span class="card-tag">录音</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&amp;fit=crop&amp;w=800&amp;q=70" alt="三只熊在雾夜森林中行走的模拟恐怖场景">
+          </figure>
+          <div class="card-body">
+            <h3>第六章 · 三种尺度的脚步声</h3>
+            <p>录音还原了三只熊返回木屋的次序：先是重且慢，再是轻而稳，最后一段几乎没有声音，只有地板下陷的闷响。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="97">♡ <span>97</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">恐怖技法</span>
+        <h2>模拟恐怖三只熊的<em style="font-style:normal;color:var(--main-2)">五个克制手法</em></h2>
+        <p>暗黑童话模拟恐怖三只熊的恐怖感来自结构与留白，而不是音量。以下五条创作原则贯穿全部九章录音。</p>
+      </div>
+      <div class="craft-grid">
+        <div class="craft-item">
+          <h3>一、把童话当卷宗写</h3>
+          <p>不使用"很久很久以前"，改用编号、日期与温度记录。童话的确定性一旦被数据替换，读者就会开始怀疑哪一项记录被改动过。</p>
+        </div>
+        <div class="craft-item">
+          <h3>二、三只熊从不齐声说话</h3>
+          <p>三只熊各有独立的语速与用词习惯，形成三种互相矛盾的陈述。恐怖源自三份证词之间无法弥合的缝隙，而不是某一句威胁。</p>
+        </div>
+        <div class="craft-item">
+          <h3>三、空间替熊发言</h3>
+          <p>门轴磨损、椅子塌陷、床单凹陷，这些都是空间留下的证词。观众无需见到熊本人，就能确认屋内发生过什么。</p>
+        </div>
+        <div class="craft-item">
+          <h3>四、让记录者变得不可信</h3>
+          <p>档案最末一页写着"此处已空"。记录者究竟是在屋外做记录，还是坐在屋内做记录，这个疑问撑起整个叙事下半程。</p>
+        </div>
+        <div class="craft-item">
+          <h3>五、用细微的声音替代惊叹</h3>
+          <p>粥勺与碗沿的触碰、木地板的下陷、呼吸底噪，音量都很低。暗黑童话模拟恐怖三只熊相信，让人紧张的往往是最轻的声音。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap feature">
+      <figure class="feature-art">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="模拟恐怖三只熊档案里的森林夜雾与远处木屋轮廓">
+      </figure>
+      <div>
+        <span class="kicker">现场摘录</span>
+        <h2>记录者的最后一段批注</h2>
+        <blockquote>「第七件物证是桌上的一只碗。它不属于大熊，也不属于中熊。我把它放回最小的那张椅子前，然后发现它比昨天更烫了。」</blockquote>
+        <p>这段话来自暗黑童话模拟恐怖三只熊的第四章附页，字迹与前三章不同，笔画更用力。我们在整理时发现，附页背面还有一行被涂改过的日期，最终保留原样，没有修正。</p>
+        <p>对读者而言，这一行涂改的日期比任何惊吓都更有效。它意味着档案本身仍在被书写，而书写者此刻还在木屋之中。这也是模拟恐怖三只熊区别于传统童话改编的关键：童话讲"发生过"，模拟恐怖讲"正在发生"。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作年表</span>
+        <h2>一部<em style="font-style:normal;color:var(--main-2)">模拟恐怖三只熊</em>的成型记录</h2>
+        <p>从最初的一则童年记忆，到九章录音定稿，整个过程可以按以下节点回溯。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">2026年3月</span>
+          <h3>第一版设定：三把椅子与一栋房子</h3>
+          <p>最初只有空间草图与三把椅子的尺寸标注。团队决定去掉所有熊的出场镜头，只保留它们留下的痕迹。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026年6月</span>
+          <h3>录音实验：三声道呼吸底噪</h3>
+          <p>完成首批环境录音，确认用三种呼吸节奏代替熊的叫声。暗黑童话模拟恐怖三只熊的声音语言自此确立。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026年9月</span>
+          <h3>档案化改写：把叙述变成卷宗</h3>
+          <p>全文改为编号档案体，加入温度记录、磨损描述与失效的日期条目，让读者自己完成推理。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026年11月</span>
+          <h3>九章定稿与现场测试</h3>
+          <p>九章内容全部定稿，完成小规模现场测试。多数读者在"最小床的凹陷"一章停下重读，确认留白有效。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026年12月</span>
+          <h3>官方网站上线与新档案筹备</h3>
+          <p>暗黑童话模拟恐怖三只熊专题站上线，同时启动番外《第四份粥》的资料整理，预计下一季度公开。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于模拟恐怖三只熊的<em style="font-style:normal;color:var(--main-2)">十个疑问</em></h2>
+        <p>点击问题即可展开，了解这部暗黑童话改编作品的阅读顺序、内容强度与制作细节。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三只熊为什么被改写成模拟恐怖题材？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>三只熊童话本身包含闯入、试用、占据三个动作，结构接近审讯流程。模拟恐怖的形式能把这三个动作还原成可以被检验的记录，让恐怖从情节转移到证据上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暗黑童话模拟恐怖三只熊需要按顺序阅读吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议按编号顺序。章节之间的温度记录、磨损描述与时间戳互相呼应，打乱顺序会丢掉部分推理线，但不会影响单章的完整理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容强度如何，是否含有血腥或跳跃惊吓？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>全集不含血腥画面与突然的音量爆发。模拟恐怖三只熊的强度来自信息缺口与反复确认，适合偏好心理悬疑的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三只熊各自代表什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大熊代表规则的来源，中熊负责执行，小熊则是规则被破坏后留下的那处空缺。三者从不齐声说话，三份陈述之间的缝隙就是叙事推进的动力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「第四份粥」是新的章节吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是番外档案，围绕第二章的温度记录展开，补充一份不属于三只熊的粥的来历。资料仍在整理中，将在下一季度公开。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <span class="kicker" style="color:var(--accent-2)">加入现场</span>
+        <h2>订阅暗黑童话模拟恐怖三只熊档案更新</h2>
+        <p>留下邮箱，第一时间获取三只熊番外《第四份粥》的公开时间、物证补充与创作手记。我们不发送与项目无关的内容。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅档案更新</button>
+        </form>
+        <p class="cta-msg" id="ctaMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>暗黑童话模拟恐怖三只熊</h3>
+        <p style="font-size:.92rem;margin-bottom:0">以三只熊童话为母本的模拟恐怖专题站，记录木屋空间、三份粥的温度差与九章录音的全过程。所有档案按编号归档，持续修订。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#origin">项目缘起</a></li>
+          <li><a href="#chapters">三只熊档案</a></li>
+          <li><a href="#craft">恐怖技法</a></li>
+          <li><a href="#timeline">创作年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#chapters">三份粥的温度记录</a></li>
+          <li><a href="#chapters">最小那把椅子的断裂方向</a></li>
+          <li><a href="#faq">模拟恐怖体量说明</a></li>
+          <li><a href="#join">档案更新订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 暗黑童话模拟恐怖三只熊 · 档案编号 SXB-03</span>
+      <span>简体中文 · 响应式页面</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">记录者信息</h3>
+    <p id="modalBody">本项目由一支专注童话改写的模拟恐怖创作小组制作，成员负责档案撰写、声音设计与空间资料整理。所有章节均以编号归档，任何修订都会留下日期记录。</p>
+    <button class="modal-close" id="modalClose" type="button">我已知晓</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"暗黑童话模拟恐怖三只熊",
+      "url":"https://sanxiong.example.com/",
+      "description":"暗黑童话模拟恐怖三只熊专题站，解析三只熊故事的模拟恐怖化改写手法、档案章节与创作年表。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@type":"Organization","name":"暗黑童话模拟恐怖三只熊创作小组"}
+    },
+    {
+      "@type":"Brand",
+      "name":"暗黑童话模拟恐怖三只熊",
+      "slogan":"三份粥、三把椅子与一次不被允许的闯入",
+      "description":"以三只熊童话为母本的模拟恐怖叙事项目，包含九章录音、物证档案与现场记录。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        n -= 1;
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        btn.classList.add('is-liked');
+        n += 1;
+        btn.firstChild.textContent = '♥ ';
+        showToast('已记录你的赞，档案热度 +1');
+      }
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-fav');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该章节，稍后可在档案夹查看' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.story-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('chapterSearch');
+  var emptyTip = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okQuery = (!q || key.indexOf(q) !== -1);
+      if(okCat && okQuery){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('is-active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('ctaForm');
+  var email = document.getElementById('ctaEmail');
+  var msg = document.getElementById('ctaMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#e9a3a3';
+      return;
+    }
+    msg.style.color = '';
+    msg.textContent = '订阅成功，档案更新将第一时间发送到 ' + val;
+    email.value = '';
+    showToast('已加入三只熊档案更新名单');
+  });
+
+  /* 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  var footerTitle = document.querySelector('.footer-grid h3');
+  if(footerTitle){
+    footerTitle.style.cursor = 'pointer';
+    footerTitle.addEventListener('click', openModal);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
